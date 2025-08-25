@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+.main{
+
+    position: relative;
+    border: 2px solid;
+    background-color: black;
+    border: 2px solid red;
+    width: 200px;
+    height: 200px;
+    margin: 250px;
+    /* transform: translate(0px); */
+    transition-duration: 4s;
+    transition-timing-function: linear;
+    /*transform: rotate(0deg); 
+*/
+    transform: scale(2,); 
+    /*transform: rotate(0deg); */
+
+}
+
+.main:hover{
+    transform: rotate(40deg);
+    background-color: gold;
+    /*
+.main:active{
+    transform: scale(-40deg);
+    background-color:blue;
+}
+}
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="main"></div>
+<div class="child"> </div>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+.main{
+    position: relative;
+    height: 80px;
+    width: 1250px;
+    border: 0.5px solid black;
+    position: fixed;
+}
+h2{
+position: absolute;
+left: 70px;
+top: 5px;
+}
+.main .home{
+    position: absolute;
+    top: 30px;
+    left: 30%;
+}
+.main .services{
+    position: absolute;
+    top: 30px;
+    left: 35%;
+}
+.main .saasproduct{
+    position: absolute;
+    top: 30px;
+    left: 40%;
+}
+.main .Team{
+    position: absolute;
+    top: 30px;
+    left: 48%;
+}
+.main .contact{
+    position: absolute;
+    top: 30px;
+    left: 53%; 
+}
+.main .AIautomation{
+    position: absolute;
+    top: 30px;
+    left: 58%;
+}
+
+
+
+.main  .home:hover{
+color: blue;
+ }
+
+
+#img{
+    position: absolute;
+    top: 30px;
+    left: 75%; 
+    width: 130px;
+    height: 35px;
+    border-radius: 100px; 
+    color:blue;
+    border-color: blue;
+    background-color: white;
+}
+#photo{
+position: absolute;
+background-color: blue;
+color: white;
+top: 30px;
+left: 87%; 
+ width: 120px;
+border-radius: 100px;
+height: 35px;
+}
+
+.child{
+position: relative;
+    height: 1200px;
+    width: 1250px;
+    border: 1px solid black;
+}
+h1{
+    position: absolute;
+    font-size: 35px;
+    top: 80px;
+    bottom: 400px;
+    margin-top: 25%;
+    left: 14px;
+    width: 260px; 
+    height:500px ;
+}
+#arrow{
+position: absolute;
+
+top: 50%;
+left: 25px;
+color: white;
+background-color: purple;
+border-radius: 20px;
+width: 190px;
+height: 40px;
+box-shadow: 2px 2px 12px 1px blueviolet;
+
+}
+h1{
+    position: absolute;
+    top:0px;
+    font-size: 33px;
+}
+
+h4{
+    position: absolute;
+    top: 37%;
+    width: 440px;
+    height: 400px;
+    left: 20px;
+}  
+.circle{
+    position: absolute;
+    left: 650px;
+    top: 270px;
+} 
+.tube{
+    position: absolute;
+    top: 559px;
+    left:790px ;
+
+    animation-name: you;
+    animation-timing-function: linear;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    transform: translateY(0px);
+} 
+@keyframes you{
+0%{
+    height: 50px;
+    width: 50px;
+}
+
+100%{
+   transform: translateY(10px);
+}
+}
+.lapt{
+    position: absolute;
+    top: 270px;
+    left: 790px;
+    animation-name: hassan;
+    animation-timing-function: linear;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    transform: translateY(0px);
+
+}
+@keyframes hassan{
+
+0%{
+    height: 50px;
+    width: 50px;
+}
+100%{
+    transform: translateY(10px)
+}
+}
+    </style>
+</head>
+<body>
+    <div class="main">
+    <h2> FOLCODOV</h2>    
+    <span class="home"> Home</span>
+    <span class="services"> services</span>
+    <span class="saasproduct"> saasproduct</span>
+    <span class="Team"> Team</span>
+    <span class="contact"> contact</span>
+    <span class="AIautomation"> AIautomation</span>
+    <input id="img" type="button" value="Get Quote">
+    <input id="photo" type="button" value="Start Project">
+    </div>
+<div class="child"> 
+<h1> Securing Codes Desigining Growth Marketing Impact</h1>
+<h4> we transform idea into stunning digital experience through innovative web development . AIsolution, Word Press expertise , strategic marketing and beauitiful design that drives real results. </h4>
+<input id="arrow" type="button" value="Start Your Journey">
+<img class="circle" src=" https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Circle_-_black_simple.svg/500px-Circle_-_black_simple.svg.png?20070329024902 " height="350px" width="350px">
+<img class="tube" src=" data:image/jpeg;base64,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 " height="50px" width="50px">
+<img class="lapt" src=" data:image/jpeg;base64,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 " height="50px" width="50px">
+</div>
+
+</body>
+</html>

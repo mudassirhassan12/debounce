@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.main{
+    position: relative;
+    border: 2px solid black;
+    height: 50px;
+    width: 50px;
+animation-name: maddy;
+animation-timing-function: linear;
+animation-iteration-count: 4;
+animation-duration: 5s;
+
+
+
+}
+@keyframes maddy {
+
+0%{
+    width:50px ;
+    height: 50px;
+}
+20%{
+    width: 100px;
+    height: 100px;
+    background-color: yellowgreen;
+}
+40%{
+    border-radius: 30%;
+}
+100%{
+    width: 500px;
+}
+
+    
+}
+
+.child{
+    position: absolute;
+
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="main">
+    <div class="child"> </div>    
+    
+    
+    </div> 
+</body>
+</html>

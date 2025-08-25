@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+.main{
+border: 2px solid;
+height: 400px;
+width: 400px;
+ margin: 100px;
+display: grid;
+grid-template-columns: 100px auto auto auto;
+grid-template-rows: 100px 100px 100px auto;
+transition: all;
+transition-duration: 7s;
+transition-timing-function: linear
+
+}
+.child{
+background-color: aquamarine;
+grid-row-start: 2;
+grid-row-end: 4;
+grid-column-start: 2;
+grid-column-end: 4;
+
+}
+.child:hover{
+    
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="main">
+<div class="child"> </div>
+<div class="child1"> </div>
+<div class="child2"> </div>
+    </div>
+</body>
+</html>

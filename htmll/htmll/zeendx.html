@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        .main{
+            position: relative;
+            border: 2px solid;
+             width: 300px;
+             height: 300px;
+        }
+        .child{
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: red;
+            width: 100px;
+            height: 100px;
+            z-index: 1;
+
+        }
+        .child1{
+             position: absolute;
+            top: 20px;
+            left: 20px;
+            background-color:green;
+            width: 100px;
+            height: 100px;
+            z-index: 2;
+        }
+        .child2{
+             position: absolute;
+            top: 30px;
+            left: 30px;
+            background-color: black;
+            width: 100px;
+            height: 100px;
+        }
+        h1{
+            background-image: linear-gradient(to left , blue,purple);
+            width: 200px;
+            border-radius: 30px;
+            color: white;
+            text-align: center;
+        }
+        .hass{
+            background-image: linear-gradient(to left , green, burlywood);
+
+        }
+        a{
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="child"></div>
+         <div class="child1"></div>
+          <div class="child2"></div>
+
+    </div>
+
+    <a href="https://google.com"><h1>submit</h1></a>
+    <a href=" https://google.com"><h1 class="hass"> hassan</h1></a>
+</body>
+</html>

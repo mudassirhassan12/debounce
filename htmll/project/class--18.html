@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .main1{
+position: relative;
+border: 2px solid;
+height: 400px;
+width: 400px;
+background-color: yellow;
+
+    }
+
+.main{
+position: absolute;
+border: 2px solid ;
+background-color: navy;
+height: 70px;
+width: 100px;
+left: 50px;
+ top: 50px;
+
+
+transition-duration: 5s;
+transition-timing-function: linear;
+
+/*transform: rotate(-40deg);*/
+transform: scalex(1.5,2 );
+/*transform: skewX(0deg) ;*/
+
+}
+
+
+.main :hover{
+transform: scaleX(40deg);
+
+}
+
+    </style>
+</head>
+<body>
+    <div class="main1"> 
+    <div class="main"> </div> 
+</div>
+</body>
+</html>

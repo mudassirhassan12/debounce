@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+.main{
+    background-image: url(https://png.pngtree.com/png-vector/20210428/ourmid/pngtree-straight-road-png-image_3252059.jpg);
+position: relative;
+width: 500px;
+height: 500px;
+border: 2px solid red;
+
+}
+img{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    top: 75%;
+    left: 25%;
+    transform: rotate(270deg);
+    transition-property: all;
+    transition-timing-function: linear;
+    transition-duration: 4s;
+}
+img:hover{
+    transform: rotate(0deg);
+    transform:translateY(-200px);
+}
+
+
+    </style>
+</head>
+<body>
+    <div class="main"> 
+<img src="https://freepng.com/uploads/images/202402/ar-silhouette-png-abstract-car-vehicla-navy-blue-design-vector_1020x.jpg">
+
+    </div>
+    <div class="child"> </div>
+</body>
+</html>

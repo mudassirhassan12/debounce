@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="zzprojectcss.css">
+</head>
+<body>
+    
+    <form action="#" id="from">
+        <div id="first">
+        <label for="name">Username</label><br>
+    <input type="text" class="input" id="name" name="name" placeholder="Enter UserName" required><br>
+    <label for="email">Email</label><br>
+    <input type="email" class="input" id="email" name="email" placeholder="Enter Email" required><br>
+    </div>
+    <button id="btn">Submit</button>
+    
+<div id="msg"></div>
+    </form>
+    <script>
+        const msg=document.getElementById('msg')
+        const btn= document.getElementById('btn')
+        btn.addEventListener('click' ,inputs)
+        function inputs(){
+            const name=document.getElementById('username').value
+            const email=document.getElementById('email').value
+            if(!name || !email){
+                msg.textContent="All Fields are required"
+
+            }else{
+                msg.textContent='from submited successfully'
+
+            }
+        }
+    </script>
+</body>
+</html>

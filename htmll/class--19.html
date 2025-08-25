@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+.main{
+position: relative;
+border: 2px solid navy;
+height: 500px;
+width: 600px;
+margin: 90px;
+box-sizing: border-box;
+perspective: 500px;
+}
+.child{
+position: absolute;
+border: 1px dotted;
+background-color: blue;
+height: 250px;
+width: 300px;
+margin: 135px;
+transform: rotatex(0deg);
+transition-property: all;
+transition-duration: 5s;
+transition-timing-function: linear;
+
+}
+.child:hover{
+    transform: rotatex(180deg);
+}
+
+
+
+    </style>
+</head>
+<body>
+    <div class="main"> 
+        <div class="child"> </div>
+    </div>
+</body>
+</html>

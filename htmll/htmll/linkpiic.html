@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .china{
+            position: relative;
+            height: 600px;
+            width: 1450px;
+            border: 2px solid;
+        }
+        .main1{
+            position: absolute;
+            height: 350px;
+            width: 23px;
+            border: 1px solid;
+            background-color: skyblue; border-color: skyblue;
+            top: 50px;
+        }
+        .main2{
+            position: absolute;
+            height: 350px;
+            width: 400px;
+            border: 1px solid;
+            left: 32px;
+            top: 50px; 
+            background-color: white;
+            border-color: white;
+        }
+        .main3{
+            position: absolute;
+            border: 2px solid;
+            height: 350px;
+            width: 350px;
+            left: 433px;
+            top: 50px;
+            background-color: skyblue;
+            border-color: skyblue
+            ;
+        }
+        .main4{
+            position: absolute;
+            border: 2px solid;
+            height: 350px;
+            width: 350px;
+            left: 785px;
+            top: 50px;
+            border-color: white;
+        }
+        .main5{
+            position: absolute;
+            border: 2px solid;
+            height: 350px;
+            width: 23px;
+            left: 989px;
+            top:50px;
+            background-color: skyblue;
+            border-color: skyblue;
+        }
+        h1{
+            position: absolute;
+            top: 110px;
+            left: 90px;
+            font-size: 40px;
+        }
+        #alex{
+            position: absolute;
+            left: 210px; 
+            color: skyblue;
+            font-size: 40px;
+        }
+        h2{
+            position: absolute;
+            color: black;
+            top: 170px;
+            left: 89px;
+        }
+        #nmbr{
+            position: absolute;
+            color: black;
+            font-size: 25px;
+            top: 55px;
+            left: 50px;
+        }
+        #mail{
+            position: absolute;
+            color: black;
+            font-size: 25px;
+            top: 100px;
+            left: 50px;
+        }
+        #site{
+            position: absolute;
+            font-size: 25px;
+            left: 50px;
+            top: 150px;
+        }
+        #street{
+            position: absolute;
+            font-size: 25px;
+            left: 50px;
+            top: 195px;
+
+        }
+        .pic{
+            position: absolute;
+            border-radius: 2000px;
+            left: 60px;
+            top: 60px;
+        
+        }
+    </style>
+</head>
+<body>
+    <div class="china"> 
+    <div class="main1"> </div>
+    <Div class="main2">
+    <h1> JHON</h1>    
+    <h1 id="alex"> ALEX</h1>
+    <h2> Managing Director</h2>
+    </Div>
+    <div class="main3"> 
+        <img class="pic" src="data:image/jpeg;base64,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 ">
+    </div>
+    <div class="main4"> 
+        <h1 id="nmbr"> 123-456-789/123-4567-890</h1>
+        <h1 id="mail"> email@yourdomain.com</h1>
+        <h1 id="site"> www.yourwebsite.com</h1>
+        <h1 id="street"> 49 Featherstone Street </h1>
+    </div>
+    <div class="main5"> </div>
+    </div>
+</body>
+</html>
